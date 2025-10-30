@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Águia Dourada — Escolinha & Times</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Águia Dourada: escolinha de futebol, categorias de base e time feminino. Formação com metodologia, paixão e excelência." />
+  <meta name="theme-color" content="#111111" />
+  <link rel="canonical" href="https://www.aguiadourada.example/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Águia Dourada — Escolinha & Times" />
+  <meta property="og:description" content="Formando atletas com paixão e excelência. Matricule-se para a aula experimental!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="assets/logo-mark.png" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Vendors -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    "name": "Águia Dourada",
+    "sport": "Soccer",
+    "url": "https://www.aguiadourada.example/",
+    "logo": "https://www.aguiadourada.example/assets/logo-mark.png",
+    "sameAs": [
+      "https://www.instagram.com/aguiadourada",
+      "https://www.facebook.com/aguiadourada"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="header" id="topo">
+    <div class="container header-content">
+      <a class="logo" href="#topo" aria-label="Águia Dourada — início">
+        <img src="assets/logo-mark.png" alt="" width="36" height="36" />
+        <span>Águia Dourada</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul role="list">
+          <li><a href="#banner">Início</a></li>
+          <li><a href="#professores">Professores</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#quadras">Quadras</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li class="divider" role="presentation"></li>
+          <li><button class="pill" data-page="escolinha">Escolinha</button></li>
+          <li><button class="pill" data-page="sub20">Sub-20</button></li>
+          <li><button class="pill" data-page="feminino">Feminino</button></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <span class="menu-icon"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner" id="banner" style="--bg:url('escolinha-foto.jpg')">
+    <img src="assets/logo-mark.png" alt="Parceiro 1" loading="lazy" />
+    <div class="container banner-overlay" id="banner-overlay" data-aos="fade-up">
+      <h1 id="banner-title">Bem-vindo à Águia Dourada</h1>
+      <p id="banner-subtitle">Formando atletas com paixão e excelência.</p>
+      <a href="#projetos" class="btn" id="banner-btn">Conheça nossos projetos</a>
+      <div class="badges">
+        <span class="badge"><i class="fa-solid fa-shield-heart"></i> Metodologia segura</span>
+        <span class="badge"><i class="fa-solid fa-person-running"></i> Times por faixa etária</span>
+        <span class="badge"><i class="fa-solid fa-trophy"></i> Foco em evolução</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- Professores -->
+    <section class="professores section-pad" id="professores">
+      <div class="container">
+        <header class="section-head">
+          <h2 data-aos="fade-up">Nosso Time de Professores</h2>
+          <p data-aos="fade-up" data-aos-delay="50">Profissionais certificados, experiência em base e performance.</p>
+        </header>
+
+        <article class="professor-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="professor-text" id="professor-text">
+            <h3>Nome do Professor</h3>
+            <p>Resumo profissional aqui...</p>
+            <ul class="list-check">
+              <li>CREF ativo</li>
+              <li>Metodologia por níveis</li>
+              <li>Relatórios de evolução</li>
+            </ul>
+          </div>
+          <div class="professor-image" id="professor-image">
+            <img src="professor1.jpg" alt="Professor em treino com atletas da base" loading="lazy" />
+          </div>
+        </article>
+
+        <div class="setas">
+          <button class="icon-btn" onclick="trocarProfessor(-1)" aria-label="Professor anterior"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="icon-btn" onclick="trocarProfessor(1)" aria-label="Próximo professor"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="content section-pad" id="projetos">
+      <div class="wave-top" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <h2 data-aos="fade-up">Projetos</h2>
+          <p data-aos="fade-up" data-aos-delay="50">Do social à formação: caminhos para cada atleta.</p>
+        </header>
+
+        <div class="grid">
+          <article class="card" data-aos="zoom-in">
+            <img src="projeto1.jpg" alt="Crianças treinando no projeto social" loading="lazy" />
+            <div class="card-body">
+              <h3>Projeto Social</h3>
+              <p>Inclusão, disciplina e aprendizagem com futebol.</p>
+            </div>
+          </article>
+
+          <article class="card" data-aos="zoom-in" data-aos-delay="50">
+            <img src="projeto2.jpg" alt="Turma de formação técnica em quadra" loading="lazy" />
+            <div class="card-body">
+              <h3>Projeto de Formação</h3>
+              <p>Evolução técnica, tática e física por etapas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quadras -->
+    <section class="quadras section-pad" id="quadras">
+      <div class="wave-top" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <h2 data-aos="fade-up">Nossas Quadras</h2>
+        </header>
+
+        <div class="quadra-card" id="quadra-card" data-aos="fade-up">
+          <img src="quadra1.jpg" alt="Quadra Society" id="quadra-image" loading="lazy" />
+          <h3 id="quadra-title">Quadra Society</h3>
+        </div>
+
+        <div class="setas">
+          <button class="icon-btn" onclick="trocarQuadra(-1)" aria-label="Quadra anterior"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="icon-btn" onclick="trocarQuadra(1)" aria-label="Próxima quadra"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos (Swiper) -->
+    <section class="testimonials section-pad" aria-label="Depoimentos de responsáveis">
+      <div class="container">
+        <header class="section-head">
+          <h2 data-aos="fade-up">Quem treina com a gente recomenda</h2>
+        </header>
+
+        <div class="swiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <blockquote>
+                <p>“Meu filho ganhou confiança e disciplina. A equipe é incrível!”</p>
+                <footer>— Ana, mãe do Enzo</footer>
+              </blockquote>
+            </div>
+            <div class="swiper-slide">
+              <blockquote>
+                <p>“Estrutura ótima e treinos organizados. Evolução nítida.”</p>
+                <footer>— Carlos, pai do Davi</footer>
+              </blockquote>
+            </div>
+            <div class="swiper-slide">
+              <blockquote>
+                <p>“As meninas se sentem acolhidas e desafiadas. Recomendo.”</p>
+                <footer>— Paula, mãe da Bia</footer>
+              </blockquote>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos de parceiros -->
+    <section class="partners" aria-label="Parceiros">
+      <div class="container">
+        <ul class="partners-row" role="list">
+         <img src="assets/partner1.png" alt="Parceiro 1" loading="lazy" />
+          <img src="assets/partner2.png" alt="Parceiro 2" loading="lazy" />
+          <img src="assets/partner3.png" alt="Parceiro 3" loading="lazy" />
+         <img src="assets/partner4.png" alt="Parceiro 4" loading="lazy" />
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="content section-pad" id="contato">
+      <div class="container">
+        <header class="section-head">
+          <h2 data-aos="fade-up">Fale Conosco</h2>
+          <p data-aos="fade-up" data-aos-delay="50">Tire dúvidas e agende sua aula experimental.</p>
+        </header>
+
+        <form id="contato-form" class="card form" method="POST" action="#" novalidate>
+          <div class="grid-2">
+            <label>
+              <span>Seu nome</span>
+              <input type="text" name="nome" placeholder="Seu nome" required />
+            </label>
+            <label>
+              <span>Seu e-mail</span>
+              <input type="email" name="email" placeholder="Seu e-mail" required />
+            </label>
+          </div>
+
+          <label>
+            <span>Mensagem</span>
+            <textarea name="mensagem" placeholder="Como podemos ajudar?" rows="4" required></textarea>
+          </label>
+
+          <button type="submit" class="btn">Enviar</button>
+          <p class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Conteúdo Extra (Escolinha / Sub-20 / Feminino) -->
+  <div id="pagina-extra" hidden></div>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/SEUNUMEROWHATSAPP" target="_blank" class="whatsapp-float" aria-label="Fale no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Águia Dourada. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script defer src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
